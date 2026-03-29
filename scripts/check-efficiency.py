@@ -41,7 +41,6 @@ PATTERNS = [
 BULK_PATTERNS = [
     "all files",
     "every file",
-    "batch",
     "for each file",
     "iterate over",
     "process all",
@@ -51,9 +50,6 @@ BULK_PATTERNS = [
     "do the same for",
     "repeat for",
     "apply to all",
-    "update all",
-    "modify all",
-    "change all",
 ]
 
 GUIDANCE = json.dumps({
@@ -77,7 +73,7 @@ BULK_GUIDANCE = json.dumps({
         "permissionDecisionReason": (
             "Slow down.\n\n"
             "Your previous message contains bulk operation language "
-            "(e.g. 'all files', 'batch', 'process all'). "
+            "(e.g. 'all files', 'process all'). "
             "This suggests you are about to apply changes in bulk.\n\n"
             "Handle one file at a time: make the edit, verify it works, "
             "then move to the next file."
